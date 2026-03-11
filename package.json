@@ -1,0 +1,24 @@
+{
+  "name": "webservice_printing",
+  "version": "1.0.0",
+  "module": "src/index.ts",
+  "type": "module",
+  "scripts": {
+    "dev": "bun run --watch src/index.ts",
+    "start": "bun run src/index.ts"
+  },
+  "dependencies": {
+    "@elysiajs/static": "^1.4.7",
+    "elysia": "^1.4.27",
+    "midtrans-client": "^1.4.3",
+    "pdf-lib": "^1.17.1"
+  },
+  "devDependencies": {
+    "bun-types": "latest",
+    "@types/bun": "latest"
+  },
+  "private": true,
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
