@@ -53,6 +53,7 @@ Project ini menggunakan **Bun** sebagai runtime super cepat yang menggantikan No
 Setelah Bun terinstall dan API Keys sudah disetup, install library yang dibutuhkan project ini:
 ```bash
 bun install
+bun add elysia @elysiajs/static midtrans-client pdf-lib
 ```
 
 ### 4. Jalankan Server
